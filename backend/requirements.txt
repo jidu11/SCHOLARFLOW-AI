@@ -1,0 +1,13 @@
+# Backend framework
+fastapi
+uvicorn[standard]
+
+# Data validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# Database engineering
+sqlalchemy[asyncio]
+asyncpg
+alembic 
